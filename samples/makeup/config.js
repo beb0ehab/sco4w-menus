@@ -6,6 +6,10 @@ window.MENU = {
   tagline: { ar: "ميكب على قد الإيد، بيوصلك لحد باب البيت", en: "Makeup that's easy on the wallet, delivered to your door" },
   logo: null, monogram: { ar: "ر", en: "R" },
   whatsapp: "201063529309",
+  message: {
+    ar: "أهلاً {shop} 👋\nعايز أطلب:\n▪️ {product}\n{optLine}▪️ السعر: {price}\n\nابعتولي تفاصيل التوصيل 🙏",
+    en: "Hi {shop} 👋\nI'd like to order:\n▪️ {product}\n{optLine}▪️ Price: {price}\n\nPlease send me the delivery details 🙏"
+  },
   currency: { ar: "ج", en: "EGP" },
   info: [
     { ar: "توصيل القاهرة والجيزة 45ج", en: "Cairo & Giza delivery 45 EGP" },

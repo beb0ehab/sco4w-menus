@@ -11,6 +11,10 @@ window.MENU = {
   tagline: { ar: "تركيبات بنعملها قدامك، وتفضل معاك طول اليوم", en: "Blends mixed to order, that last all day" },
   logo: null, monogram: { ar: "م", en: "M" },
   whatsapp: "201063529309",
+  message: {
+    ar: "أهلاً {shop} 👋\nعايز أطلب:\n▪️ {product}\n{optLine}▪️ السعر: {price}\n\nابعتولي تفاصيل التوصيل 🙏",
+    en: "Hi {shop} 👋\nI'd like to order:\n▪️ {product}\n{optLine}▪️ Price: {price}\n\nPlease send me the delivery details 🙏"
+  },
   currency: { ar: "ج", en: "EGP" },
   info: [
     { ar: "شحن لكل المحافظات", en: "Ships to every governorate" },
