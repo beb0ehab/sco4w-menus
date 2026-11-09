@@ -1,0 +1,115 @@
+/* Sco4W — لينك منيو لمحلك. الألوان والخطوط بتيجي من config.js */
+:root {
+  --bg: #f4ece1; --surface: #fffaf2; --ink: #2a1c14; --muted: #86705f;
+  --accent: #c4532d; --accent-ink: #fff; --tint: #eadbc8; --line: rgba(0,0,0,.09);
+  --radius: 18px; --hdr-bg: var(--bg); --hdr-ink: var(--ink);
+  --wa: #1f9d55;
+  --f-display: "Tajawal", system-ui, sans-serif; --f-body: "Tajawal", system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.5; min-height: 100vh; max-width: 560px; margin: 0 auto; }
+button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transparent; }
+img { display: block; max-width: 100%; }
+
+/* ---------- header (مشترك) ---------- */
+.hdr { position: relative; padding: 18px 20px 22px; background: var(--hdr-bg); color: var(--hdr-ink); overflow: hidden; }
+.hdr__top { display: flex; align-items: center; justify-content: space-between; }
+.logo { width: 58px; height: 58px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; overflow: hidden; flex: none; }
+.logo img { width: 100%; height: 100%; object-fit: cover; }
+.logo__mono { font-family: var(--f-display); font-size: 28px; line-height: 1; padding-top: 4px; }
+.lang { font-size: 13px; font-weight: 700; text-decoration: none; padding: 6px 14px; border-radius: 99px; border: 1.5px solid currentColor; opacity: .8; }
+.shop { font-family: var(--f-display); font-weight: 400; font-size: 46px; line-height: 1.15; margin-top: 14px; }
+.tag { font-size: 15px; opacity: .8; margin-top: 4px; max-width: 34ch; }
+.info { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 14px; font-size: 13px; font-weight: 500; }
+
+/* ---------- categories ---------- */
+.cats { position: sticky; top: 0; z-index: 5; display: flex; gap: 8px; overflow-x: auto; padding: 12px 16px; background: var(--bg); scrollbar-width: none; }
+.cats::-webkit-scrollbar { display: none; }
+.cat { flex: none; border: 0; background: transparent; padding: 7px 16px; border-radius: 99px; font-weight: 700; font-size: 14px; color: var(--muted); cursor: pointer; box-shadow: inset 0 0 0 1.5px var(--line); }
+.cat.on { background: var(--ink); color: var(--bg); box-shadow: none; }
+
+/* ---------- grid / cards ---------- */
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 4px 14px 20px; }
+.card { background: var(--surface); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 1px 0 var(--line); }
+.card[hidden] { display: none; }
+.art { position: relative; background: var(--tint); aspect-ratio: 1 / 1.02; display: grid; place-items: center; }
+.art__img { width: 78%; height: 86%; display: grid; place-items: center; }
+.art__img svg, .art__img img { width: 100%; height: 100%; object-fit: contain; }
+.art__img img { object-fit: cover; }
+.badge { position: absolute; top: 10px; inset-inline-start: 10px; background: var(--accent); color: var(--accent-ink); font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 6px; }
+.card__body { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.name { font-size: 15px; font-weight: 700; line-height: 1.35; }
+.note { font-size: 12.5px; color: var(--muted); line-height: 1.4; margin-top: -3px; }
+.price { display: flex; align-items: baseline; gap: 8px; }
+.price b { font-size: 17px; font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
+.price i { font-style: normal; font-size: 12.5px; font-weight: 700; color: var(--muted); }
+.price s { font-size: 12.5px; color: var(--muted); }
+.opts__head { font-size: 12px; color: var(--muted); display: flex; gap: 4px; margin-top: 2px; }
+.opts__head em { font-style: normal; font-weight: 700; color: var(--ink); }
+.opts { display: flex; flex-wrap: wrap; gap: 5px; }
+.opt { min-width: 34px; height: 30px; padding: 0 8px; border: 0; border-radius: 8px; background: var(--bg); font-size: 12.5px; font-weight: 700; cursor: pointer; box-shadow: inset 0 0 0 1.5px var(--line); }
+.opt[aria-checked="true"] { background: var(--ink); color: var(--bg); box-shadow: none; }
+.opt.out { opacity: .35; text-decoration: line-through; cursor: not-allowed; }
+.opts--sw .opt { min-width: 0; width: 26px; height: 26px; padding: 0; border-radius: 50%; background: var(--sw); box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); }
+.opts--sw .opt[aria-checked="true"] { background: var(--sw); box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--ink); }
+.order { margin-top: auto; display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; border-radius: 10px; background: var(--wa); color: #fff; font-weight: 700; font-size: 13.5px; text-decoration: none; text-align: center; padding: 6px 8px; line-height: 1.25; }
+.order[data-ready="0"] { background: transparent; color: var(--wa); box-shadow: inset 0 0 0 1.5px var(--wa); }
+.hint { font-size: 12px; color: #c0392b; font-weight: 700; min-height: 0; }
+.hint:empty { display: none; }
+.card.need .opts { animation: nudge .35s; }
+@keyframes nudge { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+
+/* ---------- footer ---------- */
+.ft { padding: 12px 20px 36px; text-align: center; font-size: 12.5px; color: var(--muted); }
+.ft__sample { display: inline-block; border: 1.5px dashed var(--muted); border-radius: 8px; padding: 6px 12px; margin-bottom: 10px; }
+.ft a { color: var(--ink); font-weight: 700; }
+
+/* =========================================================
+   Variant: stamp — محل هدوم (ورق، غرز، تيكيت أسعار)
+   ========================================================= */
+.v-stamp .hdr { padding-bottom: 26px; }
+.v-stamp .hdr::after { content: ""; position: absolute; inset: 8px; border: 1.5px dashed var(--accent); border-radius: 14px; opacity: .45; pointer-events: none; }
+.v-stamp .logo { box-shadow: 0 0 0 4px var(--hdr-bg), 0 0 0 6px var(--accent); }
+.v-stamp .shop { font-size: 54px; color: var(--accent); transform: rotate(-2deg); transform-origin: right; margin-top: 10px; }
+[dir="ltr"] .v-stamp .shop { transform-origin: left; }
+.v-stamp .info li { background: var(--surface); padding: 4px 10px; border-radius: 6px; box-shadow: 0 1px 0 var(--line); }
+.v-stamp .card { border-radius: 6px; }
+.v-stamp .price b { background: var(--accent); color: var(--accent-ink); padding: 0 8px; border-radius: 4px; transform: rotate(-2deg); display: inline-block; font-size: 15px; }
+.v-stamp .art::before { content: ""; position: absolute; top: 8px; width: 46px; height: 18px; border: 3px solid rgba(0,0,0,.18); border-bottom: 0; border-radius: 24px 24px 0 0; left: 50%; transform: translateX(-50%); }
+
+/* =========================================================
+   Variant: bubble — ميكب (وردي، استدارات، موجة)
+   ========================================================= */
+.v-bubble .hdr { padding-bottom: 46px; }
+.v-bubble .hdr::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 26px;
+  background: radial-gradient(circle at 18px 0, transparent 17px, var(--bg) 18px) 0 0 / 36px 26px repeat-x; }
+.v-bubble .hdr::before { content: ""; position: absolute; width: 220px; height: 220px; border-radius: 50%; background: var(--accent); opacity: .12; top: -70px; inset-inline-end: -60px; }
+.v-bubble .shop { font-size: 42px; font-weight: 700; letter-spacing: -.5px; position: relative; }
+.v-bubble .tag { margin-top: 12px; position: relative; }
+.v-bubble .info { position: relative; }
+.v-bubble .logo { border-radius: 40% 60% 55% 45% / 50% 45% 55% 50%; }
+.v-bubble .info li::before { content: "•"; margin-inline-end: 6px; color: var(--accent); }
+.v-bubble .card { border-radius: 26px; }
+.v-bubble .art { margin: 8px 8px 0; border-radius: 20px; }
+.v-bubble .order { border-radius: 99px; }
+.v-bubble .cat.on { background: var(--accent); color: var(--accent-ink); }
+
+/* =========================================================
+   Variant: arch — عطور (قوس، رمل، أخضر غامق)
+   ========================================================= */
+.v-arch .hdr { background: var(--bg); padding: 16px 16px 8px; }
+.v-arch .hdr__top { padding: 0 4px; }
+.v-arch .shop, .v-arch .tag, .v-arch .info { position: relative; z-index: 1; color: var(--hdr-ink); }
+.v-arch .hdr { display: flex; flex-direction: column; }
+.v-arch .hdr > .shop { margin-top: 16px; padding: 64px 18px 0; text-align: center; background: var(--hdr-bg);
+  border-radius: 999px 999px 0 0; font-size: 50px; line-height: 1.3; }
+.v-arch .hdr > .tag { background: var(--hdr-bg); text-align: center; padding: 0 22px 6px; margin: 0; max-width: none; opacity: 1; }
+.v-arch .hdr > .info { background: var(--hdr-bg); justify-content: center; margin: 0; padding: 10px 14px 20px; border-radius: 0 0 var(--radius) var(--radius); opacity: 1; }
+.v-arch .hdr > .shop::before { content: "✦"; display: block; font-size: 14px; letter-spacing: 10px; opacity: .6; margin-bottom: 2px; font-family: var(--f-body); }
+.v-arch .logo { width: 50px; height: 50px; }
+.v-arch .lang { color: var(--ink); }
+.v-arch .art { border-radius: 999px 999px 0 0; margin: 10px 10px 0; aspect-ratio: 1 / 1.15; }
+.v-arch .card { border-radius: 10px; }
+.v-arch .name { font-family: var(--f-display); font-weight: 400; font-size: 19px; line-height: 1.3; }
+.v-arch .order { border-radius: 6px; }
