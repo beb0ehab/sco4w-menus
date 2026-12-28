@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#111923">
+<title>مصنع جاسر للملابس الجاهزة · نموذج</title>
+<meta property="og:title" content="مصنع جاسر للملابس الجاهزة">
+<meta property="og:description" content="كارت إلكتروني وكتالوج جملة. نموذج تجريبي.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap">
+<style>
+:root{--navy:#111923;--navy2:#1a2532;--line:#2c3a4a;--paper:#f4efe6;--ink:#18202a;--soft:#5d6470;--red:#d8322a;--mist:#b9c3cf}
+*{box-sizing:border-box;margin:0}
+body{background:var(--navy);color:#fff;font:400 16px/1.75 Alexandria,"Segoe UI",Tahoma,sans-serif;padding-bottom:120px;overflow-x:hidden}
+button,a{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid #ffb4ae;outline-offset:3px}
+.sample{background:var(--navy2);color:var(--mist);text-align:center;font-size:13px;padding:8px 16px}
+.wrap{max-width:460px;margin:auto;padding:0 16px}
+/* tag */
+.hang{position:relative;padding-top:72px;transform-origin:50% 0;animation:swing 1.5s ease-out 1}
+@keyframes swing{0%{transform:rotate(5deg)}35%{transform:rotate(-3deg)}65%{transform:rotate(1.4deg)}100%{transform:none}}
+.thread{position:absolute;top:0;left:50%;width:60px;height:112px;margin-left:-30px;z-index:3;pointer-events:none}
+.flip{perspective:1400px}
+.tag{display:grid;transition:transform .5s;transform-style:preserve-3d}
+.tag.on{transform:rotateY(180deg)}
+.face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--paper);color:var(--ink);padding:64px 20px 20px;clip-path:polygon(16% 0,84% 0,100% 64px,100% 100%,0 100%,0 64px);border-radius:0 0 16px 16px;text-align:center}
+.face::before{content:"";position:absolute;top:22px;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:var(--navy);box-shadow:0 0 0 5px #cdbf9f}
+.back{transform:rotateY(180deg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.tag:not(.on) .back,.tag.on .front{visibility:hidden;transition:visibility 0s .25s}
+.logo{width:124px;height:124px;display:block;margin:0 auto 12px}
+h1{font-size:25px;line-height:1.4;font-weight:800}
+.sub{color:var(--soft);font-size:15px;margin-bottom:16px}
+.main{display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:10px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;width:100%}
+.main:active,.act:active{transform:translateY(1px)}
+.acts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.act{min-height:68px;border:1px solid #d5ccba;border-radius:10px;font-size:13px;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--ink)}
+.act svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.back img{width:210px;height:210px;background:#fff;padding:10px;border-radius:8px}
+.link{text-decoration:underline;text-underline-offset:4px;min-height:44px;padding:0 16px}
+svg text{direction:ltr;unicode-bidi:isolate}
+/* catalogue */
+h2{font-size:23px;font-weight:800;line-height:1.4;margin:48px 0 4px}
+.lead{color:var(--mist);font-size:15px;margin-bottom:24px}
+.item{background:var(--navy2);border-radius:16px;overflow:hidden;margin-bottom:24px}
+.stage{background:var(--paper);height:290px;display:flex;align-items:center;justify-content:center}
+.stage svg{height:262px;width:auto;max-width:90%}
+.stage .fab{transition:fill .25s}
+.info{padding:16px}
+h3{font-size:19px;font-weight:600;line-height:1.45}
+.info p{color:var(--mist);font-size:14px}
+.sw{display:flex;flex-wrap:wrap;gap:4px;margin:8px -7px 8px}
+.sw button{width:44px;height:44px;display:grid;place-items:center}
+.sw i{width:28px;height:28px;border-radius:50%;border:2px solid #ffffff55;display:block}
+.sw button[aria-pressed=true] i{box-shadow:0 0 0 3px var(--navy2),0 0 0 5px #fff}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:12px}
+.step{display:flex;align-items:center;border:1px solid #52637a;border-radius:10px}
+.step button{width:46px;height:46px;font-size:24px;line-height:1}
+.step b{min-width:34px;text-align:center;font-weight:600}
+.pick{font-size:14px;color:#fff;margin-top:12px}
+.pick:empty{display:none}
+.bar{position:fixed;inset:auto 0 0;background:#0b1118;border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s;z-index:9}
+.bar.on{transform:none;visibility:visible}
+.bar div{max-width:428px;margin:auto}
+footer{color:var(--mist);font-size:13px;text-align:center;padding:16px 0 0}
+@media(prefers-reduced-motion:reduce){.hang{animation:none}.tag,.bar{transition:none}}
+</style>
+</head>
+<body>
+<p class="sample">نموذج تجريبي: الرسومات مكان صور قطعك، والأسعار والمقاسات إنت اللي تحددها</p>
+<main class="wrap">
+<div class="hang">
+ <svg class="thread" viewBox="0 0 60 112" fill="none" stroke="#d8322a" stroke-width="2.5" stroke-linecap="round"><path d="M22 0C24 40 27 70 30 104M38 0C36 40 33 70 30 104"/></svg>
+ <div class="flip"><div class="tag" id="tag">
+  <section class="face front">
+   <svg class="logo" viewBox="0 0 124 124" role="img" aria-label="GASSER"><rect width="124" height="124" rx="62" fill="#111923"/><rect x="29" y="27" width="66" height="66" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M47 34c4 5 12 5 16 0l9 4 4 15-7 3v29H41V56l-7-3 4-15zM47 34c5 8 11 8 16 0M47 62c5 7 13 10 22 10M46 74c7 5 15 7 23 7" fill="none" stroke="#e5392f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text transform="translate(90 88) rotate(-90)" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="13" textLength="56">GASSER</text></svg>
+   <h1>مصنع جاسر للملابس الجاهزة</h1>
+   <p class="sub">جملة من المصنع. شحن لكل المحافظات.</p>
+   <a class="main" href="#shop">شوف القطع واطلب</a>
+   <div class="acts">
+    <a class="act" href="https://wa.me/201020746616" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.800z"/><path d="M9 9c0 3.500 2.500 6 6 6"/></svg>واتساب</a>
+    <a class="act" href="tel:+201020746616"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg>اتصال</a>
+    <a class="act" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></svg>المكان</a>
+    <button class="act" id="save"><svg viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M3 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg>احفظ</button>
+   </div>
+   <button class="link" id="toBack">اقلب الكارت</button>
+  </section>
+  <section class="face back">
+   <img src="qr.svg" alt="كود يفتح كارت مصنع جاسر">
+   <p><strong>صوّر الكود يفتح الكارت</strong><br>يتطبع على الشنطة والتيكيت والفاتورة</p>
+   <button class="main" id="share">ابعت الكارت لحد</button>
+   <button class="link" id="toFront">ارجع للكارت</button>
+  </section>
+ </div></div>
+</div>
+<h2 id="shop">اطلب بالدستة</h2>
+<p class="lead">اختار اللون والعدد، والطلب يوصل المصنع مكتوب على واتساب.</p>
+<div id="items"></div>
+<footer>نموذج من Sco4W</footer>
+</main>
+<div class="bar" id="bar"><div><a class="main" id="send" target="_blank" rel="noopener"></a></div></div>
+<script>
+const PHONE='201020746616',sh='fill="#000" fill-opacity=".14"',ln='fill="none" stroke="#000" stroke-opacity=".28" stroke-width="1.6" stroke-linecap="round"';
+const art={
+robe:`<svg viewBox="0 0 220 260" aria-hidden="true"><path class="fab" d="M76 62L50 78 28 168l22 7 20-52-4 118q44 12 88 0l-4-118 20 52 22-7-22-90-26-16z"/><path ${sh} d="M70 123l-4 118q12 4 24 5l-6-120zM150 123l4 118q-12 4-24 5l6-120z"/><path class="fab" d="M74 66Q76 14 110 12q34 2 36 54-36 26-72 0z"/><path ${sh} d="M74 66q36 26 72 0l-2 10q-34 22-68 0z"/><path ${ln} d="M110 14v62M70 123l6-40M150 123l-6-40"/><text transform="translate(116 96) rotate(90)" class="pr" font-family="Arial,sans-serif" font-weight="800" font-size="27" textLength="132">GASSER</text><path class="fab" d="M67 136h86v14H67z"/><path ${sh} d="M67 136h86v14H67z"/><path class="fab" d="M104 134h14v44l-7 6-7-6z"/><path ${sh} d="M104 134h14v44l-7 6-7-6z"/></svg>`,
+set:`<svg viewBox="0 0 280 260" aria-hidden="true"><path fill="#1c2229" d="M170 60h82l10 176h-34l-15-116-17 116h-34z"/><path fill="#fff" fill-opacity=".12" d="M170 60h82l1 13h-84zM252 73l9 163h-7l-9-163z"/><text transform="translate(177 128) rotate(94)" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="15">GASSER</text><path class="fab" d="M56 28L18 50 4 96l28 9 8-20-2 105h96l-2-105 8 20 24-9-14-46-34-22q-30 18-60 0z"/><path ${sh} d="M40 85l-2 105h14l2-110zM132 85l2 105h-14l-2-110z"/><path ${ln} d="M56 28q30 24 60 0M53 32q33 28 66 0"/><text x="86" y="112" text-anchor="middle" class="pr" font-family="Arial,sans-serif" font-weight="800" font-size="18">GASSER</text></svg>`,
+kid:`<svg viewBox="0 0 280 260" aria-hidden="true"><path fill="#e6e0d2" stroke="#b9b09b" stroke-width="1.5" d="M178 92h72l12 128-6 14h-26l-15-92-17 92h-26l-6-14z"/><path fill="none" stroke="#b9b09b" stroke-width="2" d="M178 104h72M171 220h30M229 220h32"/><path class="fab" d="M58 58L26 76 8 146l24 8 14-34-2 78h92l-2-78 14 34 22-8-18-70-30-18z"/><path fill="#fff" d="M80 60h22v138H80z"/><path class="fab" d="M54 60q-2-36 37-38 39 2 37 38-37 22-74 0z"/><path ${sh} d="M54 60q37 22 74 0l-1 8q-36 20-72 0z"/><path ${ln} d="M91 74v124M46 120l5-30M134 120l-5-30M44 188h92"/><circle cx="64" cy="154" r="12" fill="#fff"/><circle cx="118" cy="154" r="12" fill="#fff"/></svg>`};
+const P=[
+{id:'robe',n:'جاكيت بكابيشو وحزام',d:'خامة شتوي، طباعة على الضهر',c:[['أخضر','#0d8a4b'],['موف','#6b2a78'],['فوشيا','#dc3a92'],['برتقالي','#ee6f2d'],['جملي','#85603c'],['رمادي','#8d9399'],['أسود','#22272d']]},
+{id:'set',n:'ترنج رجالي قطعتين',d:'تيشيرت وبنطلون',c:[['أحمر','#c9252c'],['أصفر','#f0c11e'],['أزرق','#2743b0'],['أبيض','#ffffff'],['أسود','#22272d']]},
+{id:'kid',n:'طقم أطفال شتوي',d:'جاكيت بكابيشو وبنطلون',c:[['رمادي','#8b8790'],['كحلي','#26385c'],['أحمر','#c9252c']]}];
+const cart={},$=s=>document.querySelector(s),el={};
+const light=h=>['#ffffff','#f0c11e'].includes(h);
+$('#items').innerHTML=P.map((p,i)=>`<article class="item" data-i="${i}"><div class="stage">${art[p.id]}</div><div class="info"><h3>${p.n}</h3><p>${p.d}</p><div class="sw" role="group" aria-label="اللون">${p.c.map((c,j)=>`<button data-c="${j}" aria-label="${c[0]}" aria-pressed="false"><i style="background:${c[1]}"></i></button>`).join('')}</div><div class="row"><span class="nm"></span><div class="step"><button data-d="1" aria-label="زوّد دستة">+</button><b aria-live="polite">0</b><button data-d="-1" aria-label="قلّل دستة">−</button></div></div><p class="pick"></p></div></article>`).join('');
+const dz=n=>n==1?'دستة':n==2?'دستتين':n<=10?n+' دست':n+' دستة';
+function draw(a){const p=P[a.dataset.i],s=a.sel||0,c=p.c[s],k=j=>p.id+j;
+ a.querySelectorAll('.fab').forEach(f=>{f.setAttribute('fill',c[1]);if(light(c[1])){f.setAttribute('stroke','#b9b09b');f.setAttribute('stroke-width','1.2')}else f.removeAttribute('stroke')});
+ a.querySelectorAll('.pr').forEach(t=>t.setAttribute('fill',light(c[1])||['#8d9399','#ee6f2d'].includes(c[1])?'#1a1f26':'#fff'));
+ a.querySelectorAll('.sw button').forEach((b,j)=>b.setAttribute('aria-pressed',j==s));
+ a.querySelector('.nm').textContent='بالدستة · '+c[0];a.querySelector('.step b').textContent=cart[k(s)]||0;
+ a.querySelector('.pick').textContent=p.c.map((x,j)=>cart[k(j)]?x[0]+' '+dz(cart[k(j)]):'').filter(Boolean).join('، ');
+ const L=P.flatMap(p=>p.c.map((x,j)=>cart[p.id+j]?`- ${p.n} (${x[0]}): ${dz(cart[p.id+j])}`:'')).filter(Boolean),T=Object.values(cart).reduce((x,y)=>x+y,0);
+ $('#bar').classList.toggle('on',T>0);$('#send').textContent='ابعت الطلب واتساب · '+dz(T||1);
+ $('#send').href=`https://wa.me/${PHONE}?text=`+encodeURIComponent('السلام عليكم، عايز أطلب جملة:\n'+L.join('\n')+'\nالإجمالي: '+dz(T||1))}
+document.querySelectorAll('.item').forEach(a=>{draw(a);a.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.c)a.sel=+b.dataset.c;else{const k=P[a.dataset.i].id+(a.sel||0);cart[k]=Math.max(0,(cart[k]||0)+ +b.dataset.d)}draw(a)}});
+$('#toBack').onclick=()=>{$('#tag').classList.add('on');setTimeout(()=>$('#toFront').focus({preventScroll:true}),300)};
+$('#toFront').onclick=()=>{$('#tag').classList.remove('on');setTimeout(()=>$('#toBack').focus({preventScroll:true}),300)};
+$('#share').onclick=async()=>{const u=location.href.split('#')[0];try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);$('#share').textContent='اللينك اتنسخ'}}catch(e){}};
+$('#save').onclick=()=>{const v='BEGIN:VCARD\r\nVERSION:3.0\r\nN:;مصنع جاسر للملابس الجاهزة;;;\r\nFN:مصنع جاسر للملابس الجاهزة\r\nTEL;TYPE=CELL:+201020746616\r\nEND:VCARD',a=document.createElement('a');a.href=URL.createObjectURL(new Blob([v],{type:'text/vcard'}));a.download='gasser.vcf';a.click()};
+</script>
+</body>
+</html>
